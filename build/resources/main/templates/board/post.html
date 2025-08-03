@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="fragments/header :: head"></head>
+<body>
+<h2>글 작성</h2>
+<form th:action="@{/board/post}" th:object="${board}" method="post">
+    <label>제목: <input type="text" th:field="*{title}"/></label><br>
+    <label>내용:<br><textarea th:field="*{content}" rows="10" cols="50"></textarea></label><br>
+    <button type="submit">등록</button>
+</form>
+</body>
+</html>

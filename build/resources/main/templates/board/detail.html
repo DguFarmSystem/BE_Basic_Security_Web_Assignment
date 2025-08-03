@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="fragments/header :: head"></head>
+<body>
+<h2>게시글 상세</h2>
+<p><strong>제목:</strong> <span th:text="${board.title}"></span></p>
+<p><strong>작성자:</strong> <span th:text="${board.writer}"></span></p>
+<p><strong>내용:</strong></p>
+<p th:text="${board.content}"></p>
+
+<a th:href="@{'/board/update/' + ${board.id}}">수정</a> |
+<a th:href="@{'/board/delete/' + ${board.id}}">삭제</a> |
+<a th:href="@{/board}">목록</a>
+</body>
+</html>
