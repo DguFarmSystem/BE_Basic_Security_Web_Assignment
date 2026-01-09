@@ -25,3 +25,7 @@
 Notion: https://kimsoobin1602.notion.site/217957a41faf8011aaa8da76eec79cb0?source=copy_link
 
 구글폼: https://forms.gle/Py3kLEcSf1SBSGG78
+
+허강석
+
+허강석 / 전자전기공학부 / 2022111860  
